@@ -1,9 +1,17 @@
 # reclamation-vol: claim after a cancelled or delayed flight (Canada, Quebec)
 
-> **[Version française](README.md)** (the skill was written in French first)
+> [!CAUTION]
+> **Use at your own risk.**
 >
-> ⚠️ **Unofficial legal information tool, not legal advice.**
-> Read the [disclaimer](AVERTISSEMENT.md) before using it.
+> **This is not legal advice**, nor professional advice of any kind. It is an
+> unofficial general information tool that relies on artificial intelligence,
+> and AI can be wrong or out of date. Check every amount, deadline and rule
+> against the official source before you act. **You alone are responsible**
+> for your claim, for what you send and for your deadlines. No warranty, no
+> liability on the author's part. Read the [full disclaimer](AVERTISSEMENT.md)
+> before using it.
+
+**[Version française](README.md)** (the skill was written in French first)
 
 **Version 1.0.0** · Rules checked on December 5, 2026 · MIT License
 
@@ -39,7 +47,8 @@ tells you **first** if something changed since.
 
 **1. Download the skill** (one file, no GitHub account needed):
 [**reclamation-vol.zip**](../../releases/latest/download/reclamation-vol.zip).
-Do not unzip it.
+Do not unzip it. By downloading it, you agree to use it at your own risk
+(see the [disclaimer](AVERTISSEMENT.md)).
 
 **2. Add it to Claude** (Free, Pro, Max, Team and Enterprise plans; code
 execution must be enabled):

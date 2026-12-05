@@ -4,7 +4,8 @@
 
 ## Français
 
-**Lis ceci avant d'utiliser le skill reclamation-vol.**
+**Lis ceci avant d'utiliser le skill reclamation-vol. À utiliser à tes
+risques et périls : ceci n'est pas un avis juridique.**
 
 1. **Information juridique générale, pas un avis juridique.** Ce skill donne
    de l'information générale sur les règles qui protègent les passagers
@@ -54,7 +55,8 @@ transports du Canada (otc-cta.gc.ca).
 
 ## English
 
-**Read this before using the reclamation-vol skill.**
+**Read this before using the reclamation-vol skill. Use at your own risk:
+this is not legal advice.**
 
 1. **General legal information, not legal advice.** This skill provides
    general information about the rules that protect air passengers, and

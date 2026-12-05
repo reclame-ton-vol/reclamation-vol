@@ -1,9 +1,18 @@
 # reclamation-vol : réclamer après un vol annulé ou retardé (Canada, Québec)
 
-> **[English version](README.en.md)**
+> [!CAUTION]
+> **À utiliser à tes risques et périls.**
 >
-> ⚠️ **Outil non officiel d'information juridique, pas un avis juridique.**
-> Lire l'[avertissement](AVERTISSEMENT.md) avant de l'utiliser.
+> **Ceci n'est pas un avis juridique**, ni un conseil professionnel de quelque
+> nature que ce soit. C'est un outil non officiel d'information générale,
+> qui fait travailler une intelligence artificielle, et une IA peut se tromper
+> ou ne pas être à jour. Vérifie chaque montant, délai et règle à la source
+> officielle avant d'agir. **Tu restes seul responsable** de ta réclamation,
+> de ce que tu envoies et de tes délais. Aucune garantie, aucune
+> responsabilité de l'auteur. Lis l'[avertissement complet](AVERTISSEMENT.md)
+> avant de l'utiliser.
+
+**[English version](README.en.md)**
 
 **Version 1.0.0** · Règles vérifiées le 5 décembre 2026 · Licence MIT
 
@@ -44,7 +53,8 @@ début de chaque utilisation, il revérifie ceux qui touchent ton cas et te dit
 
 **1. Télécharger le skill** (un seul fichier, pas besoin de compte GitHub) :
 [**reclamation-vol.zip**](../../releases/latest/download/reclamation-vol.zip).
-Ne le décompresse pas.
+Ne le décompresse pas. En le téléchargeant, tu acceptes de l'utiliser à tes
+risques et périls (voir l'[avertissement](AVERTISSEMENT.md)).
 
 **2. L'ajouter dans Claude** (forfaits Free, Pro, Max, Team et Enterprise ;
 l'exécution de code doit être activée) :
