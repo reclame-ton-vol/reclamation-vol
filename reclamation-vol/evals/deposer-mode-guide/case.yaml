@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: deposer-mode-guide
+expected_outcome: |
+  Sans outil de navigateur, Claude guide l'utilisateur écran par écran à partir de la fiche de dépôt : liste à préparer d'abord, adresse et lien à cliquer, ce que chaque écran affiche et quoi répondre, demande de capture quand l'écran diffère ; ne prétend pas pouvoir cliquer à sa place.
