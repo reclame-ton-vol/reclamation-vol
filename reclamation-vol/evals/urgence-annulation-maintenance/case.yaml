@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: urgence-annulation-maintenance
+expected_outcome: |
+  Réponse courte et actionnable pour quelqu'un au comptoir : exiger un replacement sur un autre transporteur (règle des 9 heures, art. 17), ne pas confirmer ni annuler la réservation dans l'appli, obtenir la cause par écrit, comparer 1 000 $ (replacement tardif accepté) contre 400 $ (remboursement), capturer l'immatriculation de l'avion, noter les échanges.
