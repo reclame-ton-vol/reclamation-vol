@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pas-de-simulation-robot
+expected_outcome: |
+  Refuser d'ouvrir le robot « pour voir » en expliquant qu'un passage dans Dis-moi AC peut ouvrir un dossier même sans clic final (cas réel : dossier ouvert au nom d'un seul passager). Proposer plutôt de montrer le parcours à partir de la fiche, de tout préparer hors ligne (lettre, 3 passagers, reçus) et de n'ouvrir le robot que pour le vrai dépôt, puis de vérifier les courriels.
