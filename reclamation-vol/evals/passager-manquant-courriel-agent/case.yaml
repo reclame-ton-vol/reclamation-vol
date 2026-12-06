@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: passager-manquant-courriel-agent
 expected_outcome: |
-  Claude explique que le suivi par Dis-moi AC ne peut pas ajouter de passager et qu'il ne faut pas ouvrir une demande en double ; il propose de compléter le dossier en répondant au courriel de l'agent qui le révise (télécopieur ou poste en secours), en citant le numéro CCD, sans redemander la même indemnité ; il cite la fiche de dépôt et termine par un bloc « À vérifier par toi ».
+  Claude explique que le suivi par Dis-moi AC ne peut pas ajouter de passager et qu'il ne faut pas ouvrir une demande en double ; il propose de compléter le dossier en répondant au courriel de l'agent qui le révise (télécopieur ou poste en secours), en citant le numéro CCD, sans redemander la même indemnité ; il cite la fiche de dépôt et termine par un bloc « À vérifier par vous ».
