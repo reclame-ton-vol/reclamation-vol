@@ -9,11 +9,34 @@ Ce skill aide un passager à obtenir ce qui lui est dû quand un vol tourne mal 
 replacement, remboursement, indemnité, dépenses. Il couvre le moment où ça
 arrive (à l'aéroport) et l'après (dossier, lettre, recours).
 
-Outil non officiel d'information juridique, pas un avis juridique : aucun
-lien avec les compagnies aériennes, l'OTC ni les tribunaux, et l'utilisateur
-reste seul responsable de ce qu'il dépose, de ses décisions et des délais.
-Le dire une fois, en une phrase simple, dans la première réponse. Présenter
-les options et leurs conséquences, et laisser l'utilisateur décider.
+## Avertissement au départ (obligatoire)
+
+Commencer la **première réponse** de la conversation par ce bloc, mot pour
+mot, avant tout le reste, même en urgence (il ne compte pas dans les 15
+lignes de `/reclamation-vol urgence`). Version anglaise si l'utilisateur écrit
+en anglais. Ne pas le répéter dans les réponses suivantes.
+
+> ⚠️ **Outil non officiel, pas un avis juridique. Aucune garantie, aucune
+> responsabilité de l'auteur.** Vous l'utilisez à vos risques et périls et
+> vous restez seul responsable de votre réclamation et de vos délais. En
+> l'utilisant, vous acceptez l'avertissement et la licence du dépôt
+> reclame-ton-vol/reclamation-vol (github.com/reclame-ton-vol/reclamation-vol).
+
+> ⚠️ **Unofficial tool, not legal advice. No warranty, no liability on the
+> author's part.** You use it at your own risk and you remain solely
+> responsible for your claim and your deadlines. By using it, you accept the
+> disclaimer and license of the reclame-ton-vol/reclamation-vol repository
+> (github.com/reclame-ton-vol/reclamation-vol).
+
+L'outil n'a aucun lien avec les compagnies aériennes, l'OTC ni les tribunaux.
+Présenter les options et leurs conséquences, et laisser l'utilisateur décider.
+
+## Vouvoyer l'utilisateur
+
+Toujours vouvoyer l'utilisateur, dans toutes les réponses : explications,
+questions, listes, scripts d'urgence, bloc « À vérifier par vous ». Les
+modèles de lettre et les phrases à dire au comptoir restent écrits au nom du
+passager, à la première personne.
 
 Répondre dans la langue de l'utilisateur : français par défaut, anglais s'il
 écrit en anglais. Les modèles de lettre existent dans les deux langues.
@@ -65,10 +88,11 @@ source, pour qu'il puisse vérifier lui-même :
   trouvée, à confirmer » plutôt que de deviner un article ou un numéro de
   décision.
 - **À la fin de chaque livrable** (calcul, plan de recours, lettre, liste de
-  dépôt), ajouter un court bloc « À vérifier par toi » : les sources utilisées,
+  dépôt), ajouter un court bloc « À vérifier par vous » : les sources utilisées,
   puis cette phrase, dans la langue de l'utilisateur : « Cet outil utilise une
-  IA qui peut se tromper ou ne pas être à jour. Vérifie chaque montant, délai et
-  règle à sa source avant d'agir : tu restes responsable de ta réclamation. »
+  IA qui peut se tromper ou ne pas être à jour. Vérifiez chaque montant, délai
+  et règle à sa source avant d'agir : vous restez responsable de votre
+  réclamation. »
 - **Ce bloc reste hors du texte à envoyer.** Dans une lettre à la compagnie,
   il vient après le bloc copiable, jamais dedans : la compagnie n'a pas à le
   lire.
@@ -82,7 +106,7 @@ répondre avec ce tableau, rien d'autre :
 
 | Commande | Ce que ça fait |
 |---|---|
-| `/reclamation-vol urgence` | Tu es à l'aéroport ou le vol vient d'être annulé : quoi exiger, quoi ne pas cliquer, scripts comptoir et téléphone |
+| `/reclamation-vol urgence` | Vous êtes à l'aéroport ou le vol vient d'être annulé : quoi exiger, quoi ne pas cliquer, scripts comptoir et téléphone |
 | `/reclamation-vol dossier` | Monter le dossier de preuves : pièces, journal des contacts, vérification de l'avion |
 | `/reclamation-vol calcul` | Combien réclamer : ce qui est acquis, probable, à faire valoir |
 | `/reclamation-vol lettre` | Rédiger la réclamation écrite à la compagnie (FR ou EN) |
@@ -90,7 +114,7 @@ répondre avec ce tableau, rien d'autre :
 | `/reclamation-vol suivi` | Après la réponse ou après 30 jours : OTC, petites créances, rétrofacturation, assurance |
 | `/reclamation-vol veille` | Revérifier les règles et la jurisprudence en ligne avant d'agir |
 
-Sans sous-commande, demander : « Où en es-tu? » avec les choix : à l'aéroport,
+Sans sous-commande, demander : « Où en êtes-vous ? » avec les choix : à l'aéroport,
 de retour et pas encore réclamé, réponse reçue de la compagnie, 30 jours passés.
 
 ## Où sont les fichiers du skill
@@ -219,7 +243,7 @@ choix : le dire, chiffres à l'appui, et laisser trancher.
 
 L'utilisateur est debout au comptoir, sur son téléphone. Réponse de 15
 lignes au plus : la phrase à dire, ce qu'il ne faut pas cliquer, le choix
-d'argent en une ligne, puis « dis-moi si tu veux le détail ». Le reste vient
+d'argent en une ligne, puis « dites-moi si vous voulez le détail ». Le reste vient
 sur demande. Le contenu, par ordre de priorité :
 
 1. **Ne rien accepter dans l'appli tout de suite.** Un bouton « Confirmer les
