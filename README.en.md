@@ -16,7 +16,7 @@
 
 **[Version française](README.md)** (the skill was written in French first)
 
-**Version 1.0.0** · Rules checked on December 5, 2026 · MIT License
+**Version 1.1.0** · Rules checked on December 5, 2026 · MIT License
 
 A skill for Claude that helps a passenger get what they are owed when a
 flight goes wrong: rebooking, refund, compensation, expenses. It covers the
@@ -85,7 +85,9 @@ screenshot.
 
 Every amount, deadline or rule comes with its source (regulation section, CTA
 decision, court ruling, official page) and the date it was checked. Every
-calculation, letter or plan ends with a "Check this yourself" block. AI can be
+calculation, letter or plan ends with a "Check this yourself" block. The first
+answer of every conversation starts with the disclaimer: not legal advice, no
+warranty, no liability on the author's part, use at your own risk. AI can be
 wrong or out of date: check the source before you act. You remain responsible
 for your claim.
 

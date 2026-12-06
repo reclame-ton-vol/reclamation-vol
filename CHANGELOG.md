@@ -1,5 +1,16 @@
 # Historique des versions
 
+## 1.1.0 (décembre 2026)
+
+- Avertissement fixe au début de la première réponse de chaque
+  conversation, recopié mot pour mot (français ou anglais) : outil non
+  officiel, pas un avis juridique, aucune garantie, aucune responsabilité
+  de l'auteur, à vos risques et périls, acceptation de l'avertissement et de
+  la licence.
+- Le skill vouvoie l'utilisateur dans toutes ses réponses ; le bloc de fin
+  s'appelle maintenant « À vérifier par vous ».
+- Nouveau cas de test `avertissement-depart-vouvoiement` (8 cas de test).
+
 ## 1.0.0 (décembre 2026)
 
 Première version publique.

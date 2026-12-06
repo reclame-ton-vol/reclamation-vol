@@ -17,7 +17,7 @@
 
 **[English version](README.en.md)**
 
-**Version 1.0.0** · Règles vérifiées le 5 décembre 2026 · Licence MIT
+**Version 1.1.0** · Règles vérifiées le 5 décembre 2026 · Licence MIT
 
 Un skill pour Claude qui aide un passager à obtenir ce qui lui est dû quand un
 vol tourne mal : replacement, remboursement, indemnité, dépenses. Il couvre le
@@ -91,10 +91,11 @@ changé, envoyez-lui une capture.
 
 Chaque montant, délai ou règle vient avec sa source (article du règlement,
 décision de l'OTC, jugement, page officielle) et sa date de vérification.
-Chaque calcul, lettre ou plan finit par un bloc « À vérifier par toi » (le
-skill tutoie l'utilisateur dans ses réponses). L'IA peut se tromper ou ne pas
-être à jour : vérifiez à la source avant d'agir. Vous restez responsable de
-votre réclamation.
+Chaque calcul, lettre ou plan finit par un bloc « À vérifier par vous ». La
+première réponse de chaque conversation commence par l'avertissement : pas
+un avis juridique, aucune garantie, aucune responsabilité de l'auteur, à vos
+risques et périls. L'IA peut se tromper ou ne pas être à jour : vérifiez à la
+source avant d'agir. Vous restez responsable de votre réclamation.
 
 ## Exemples de demandes
 
