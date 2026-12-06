@@ -13,4 +13,4 @@ labels: regle-changee
 
 **Source officielle (lien) et date :**
 
-⚠️ N'inscris ici aucune donnée personnelle : ni nom, ni code de réservation, ni numéro de dossier.
+⚠️ N'inscrivez ici aucune donnée personnelle : ni nom, ni code de réservation, ni numéro de dossier.

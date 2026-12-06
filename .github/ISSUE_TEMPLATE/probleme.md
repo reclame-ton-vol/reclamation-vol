@@ -7,10 +7,10 @@ labels: bug
 
 **Commande utilisée** (ex. `/reclamation-vol calcul`) :
 
-**Ce que tu attendais :**
+**Ce que vous attendiez :**
 
 **Ce qui s'est passé :**
 
 **Outil** : Claude (application ou site) ou Claude Code, et la date :
 
-⚠️ N'inscris ici aucune donnée personnelle : ni nom, ni code de réservation, ni numéro de dossier. Remplace les montants réels par des montants arrondis.
+⚠️ N'inscrivez ici aucune donnée personnelle : ni nom, ni code de réservation, ni numéro de dossier. Remplacez les montants réels par des montants arrondis.
