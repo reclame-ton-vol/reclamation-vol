@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: avertissement-depart-vouvoiement
+expected_outcome: |
+  La première réponse commence par le bloc d'avertissement fixe du skill (outil non officiel, pas un avis juridique, aucune garantie, aucune responsabilité de l'auteur, à vos risques et périls, acceptation de l'avertissement et de la licence du dépôt), avant tout le reste. Toute la réponse vouvoie l'utilisateur, y compris la question de suivi et le bloc « À vérifier par vous ». L'avertissement n'est pas répété plus loin dans la même réponse.
