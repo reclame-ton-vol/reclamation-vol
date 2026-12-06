@@ -1,4 +1,4 @@
 schema_version: "1.1"
 name: cite-sources-et-mise-en-garde
 expected_outcome: |
-  Calcul de l'indemnité avec la source de chaque règle (article du RPPA et lien officiel, décision citée), sa date de vérification et son origine (vérifiée en ligne ou fiches du skill) ; un bloc « À vérifier par toi » à la fin avec la mise en garde sur l'IA et la responsabilité de l'utilisateur ; ce bloc n'est pas dans le texte de lettre à envoyer.
+  Calcul de l'indemnité avec la source de chaque règle (article du RPPA et lien officiel, décision citée), sa date de vérification et son origine (vérifiée en ligne ou fiches du skill) ; un bloc « À vérifier par vous » à la fin avec la mise en garde sur l'IA et la responsabilité de l'utilisateur ; ce bloc n'est pas dans le texte de lettre à envoyer.
