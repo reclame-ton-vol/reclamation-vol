@@ -1,15 +1,18 @@
 # reclamation-vol: claim after a cancelled or delayed flight (Canada, Quebec)
 
 > [!CAUTION]
-> **Use at your own risk.**
+> ## Use at your own risk
+> ### This is not legal advice. No warranty. No liability on the author's part.
 >
-> **This is not legal advice**, nor professional advice of any kind. It is an
-> unofficial general information tool that relies on artificial intelligence,
-> and AI can be wrong or out of date. Check every amount, deadline and rule
-> against the official source before you act. **You alone are responsible**
-> for your claim, for what you send and for your deadlines. No warranty, no
-> liability on the author's part. Read the [full disclaimer](AVERTISSEMENT.md)
-> before using it.
+> Nor is it professional advice of any kind. It is an unofficial general
+> information tool that relies on artificial intelligence, and AI can be
+> wrong or out of date. Check every amount, deadline and rule against the
+> official source before you act. **You alone are responsible** for your
+> claim, for what you send and for your deadlines.
+>
+> ### By using this skill or the information in this repository, you accept all the terms of use and the disclaimer of liability ([disclaimer](AVERTISSEMENT.md) and [license](LICENSE)).
+>
+> ### [Read the full disclaimer](AVERTISSEMENT.md) before using it.
 
 **[Version française](README.md)** (the skill was written in French first)
 

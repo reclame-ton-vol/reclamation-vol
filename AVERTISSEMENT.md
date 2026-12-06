@@ -4,33 +4,38 @@
 
 ## Français
 
-**Lis ceci avant d'utiliser le skill reclamation-vol. À utiliser à tes
-risques et périls : ceci n'est pas un avis juridique.**
+> [!CAUTION]
+> ## À utiliser à vos risques et périls
+> ### Ceci n'est pas un avis juridique. Aucune garantie. Aucune responsabilité de l'auteur.
+>
+> ### En utilisant ce skill ou les informations de ce dépôt, vous acceptez l'ensemble des conditions d'utilisation et le dégagement de responsabilité ci-dessous.
+
+Lisez ceci avant d'utiliser le skill reclamation-vol.
 
 1. **Information juridique générale, pas un avis juridique.** Ce skill donne
    de l'information générale sur les règles qui protègent les passagers
    aériens et des modèles de documents. Il ne donne pas d'avis juridique sur
-   ta situation particulière. L'auteur n'est pas avocat. Utiliser ce skill ne
-   crée aucune relation avocat-client, ni avec l'auteur ni avec personne
+   votre situation particulière. L'auteur n'est pas avocat. Utiliser ce skill
+   ne crée aucune relation avocat-client, ni avec l'auteur ni avec personne
    d'autre.
 
 2. **Aucune garantie.** Le contenu est fourni « tel quel ». Il peut contenir
    des erreurs ou des omissions, et les règles changent : lois, règlements,
    jugements, tarifs des compagnies et formulaires en ligne. La date de
    dernière vérification de chaque fait est indiquée dans
-   `reclamation-vol/reference/faits-dates.md`. Vérifie toujours auprès des
+   `reclamation-vol/reference/faits-dates.md`. Vérifiez toujours auprès des
    sources officielles avant d'agir.
 
 3. **Les réponses sont générées par une intelligence artificielle.** Le skill
-   guide un assistant d'IA (Claude), qui peut se tromper, mal comprendre ta
-   situation ou mal appliquer une règle. L'auteur ne contrôle ni le modèle ni
-   les outils qu'il utilise (navigateur, connecteurs, agents).
+   guide un assistant d'IA (Claude), qui peut se tromper, mal comprendre
+   votre situation ou mal appliquer une règle. L'auteur ne contrôle ni le
+   modèle ni les outils qu'il utilise (navigateur, connecteurs, agents).
 
-4. **Tu restes seul responsable** de tes décisions, de ce que tu écris, de ce
-   que tu déposes ou envoies, et du respect des délais. Le skill ne dépose et
-   n'envoie rien à ta place. Relis tout avant de soumettre. Attention : un
-   formulaire ou un robot de réclamation peut enregistrer une demande avant
-   le bouton final.
+4. **Vous restez seul responsable** de vos décisions, de ce que vous écrivez,
+   de ce que vous déposez ou envoyez, et du respect des délais. Le skill ne
+   dépose et n'envoie rien à votre place. Relisez tout avant de soumettre.
+   Attention : un formulaire ou un robot de réclamation peut enregistrer une
+   demande avant le bouton final.
 
 5. **Limitation de responsabilité.** Dans toute la mesure permise par la loi
    applicable, l'auteur et les contributeurs ne sont responsables d'aucun
@@ -47,16 +52,26 @@ risques et périls : ceci n'est pas un avis juridique.**
 7. **Gratuit et ouvert.** Le skill est distribué gratuitement sous licence MIT
    (voir `LICENSE`), sans service, sans contrepartie et sans suivi de dossier.
 
-**Pour un avis sur ta situation** : un avocat, une clinique juridique, ou des
-ressources d'information comme Éducaloi (educaloi.qc.ca) et l'Office des
+8. **Acceptation.** En utilisant ce skill ou les informations de ce dépôt,
+   vous acceptez l'ensemble de ces conditions d'utilisation et ce dégagement
+   de responsabilité, ainsi que la licence. Si vous ne les acceptez pas,
+   n'utilisez ni le skill ni ces informations.
+
+**Pour un avis sur votre situation** : un avocat, une clinique juridique, ou
+des ressources d'information comme Éducaloi (educaloi.qc.ca) et l'Office des
 transports du Canada (otc-cta.gc.ca).
 
 ---
 
 ## English
 
-**Read this before using the reclamation-vol skill. Use at your own risk:
-this is not legal advice.**
+> [!CAUTION]
+> ## Use at your own risk
+> ### This is not legal advice. No warranty. No liability on the author's part.
+>
+> ### By using this skill or the information in this repository, you accept all the terms of use and the disclaimer of liability below.
+
+Read this before using the reclamation-vol skill.
 
 1. **General legal information, not legal advice.** This skill provides
    general information about the rules that protect air passengers, and
@@ -94,6 +109,11 @@ this is not legal advice.**
 7. **Free and open.** The skill is distributed free of charge under the MIT
    License (see `LICENSE`), with no service, no consideration and no case
    follow-up.
+
+8. **Acceptance.** By using this skill or the information in this
+   repository, you accept all of these terms of use and this disclaimer of
+   liability, as well as the license. If you do not accept them, do not use
+   the skill or this information.
 
 **For advice about your situation**: a lawyer, a legal clinic, or information
 resources such as Éducaloi (educaloi.qc.ca) and the Canadian Transportation
